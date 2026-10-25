@@ -1,161 +1,33 @@
-<div align="center">
+# Redline Task Manager
 
-# 🚀 CC Web Dev Bootcamp – Submissions
+Redline is a dependency-free, browser-based task manager with a black and red interface. It stores tasks in the browser's Local Storage, so the app works offline and does not require a backend.
 
-Welcome! This repository is where you will submit your assignments for the **Coding Club Web Development Bootcamp**.
-**Build consistently. Learn deeply. Improve every time.**
+## Run the app
 
-</div>
+Open [proj.html](./proj.html) in a modern browser. No install, build step, or server is required.
 
----
+## Pages
 
-## 📂 Folder Structure (STRICT)
+- **Dashboard** (`proj.html`): See totals, completion progress, the highest-priority deadline countdown, and the top five important task notifications.
+- **Tasks** (`tasks.html`): Add, edit, complete, delete, search, sort, and filter tasks. Schedule a due date, an optional start time, and an optional end time. End time can be left blank when the finish time is unknown.
+- **Timer** (`timer.html`): Use the standalone Pomodoro and Stopwatch workspace with task focus, custom durations, and automatic breaks.
+- **Insights** (`insights.html`): Review completion rate, overdue work, weekly deadlines, category distribution, and priority mix.
+- **Settings** (`settings.html`): See where data is stored and delete all saved tasks.
 
-Follow this exactly:
+## Focus timer
 
-```
-YourName_USN/
-│
-├── Assignment_1/
-│   └── (files)
-│
-├── Assignment_2/
-│   └── (files)
-│
-└── ...
-```
+The Timer page includes Pomodoro presets of 5, 10, 30, 60, and 180 minutes, plus a custom duration. A 5-minute break starts automatically after each completed Pomodoro. Stopwatch mode is available for open-ended work. Select a pending task to connect the session to it, or choose **No task - free focus** to run the timer independently.
 
-### 📌 Naming Convention
+## Task data
 
-* Format:
+Tasks are saved under the `daymark-tasks` Local Storage key. The app also reads the older `tasks` key when present, allowing existing task data to continue working. Existing tasks without time fields continue to work and are treated as date-only tasks. Data is local to the browser and is not sent to a server.
 
-  ```
-  FullName_USN
-  ```
-* Example:
+## Project files
 
-  ```
-  Varun_Aditya_1RV24IS143
-  ```
+- `proj.html`, `tasks.html`, `timer.html`, `insights.html`, and `settings.html` are the page entry points.
+- `proj.css` contains the shared responsive black and red theme.
+- `proj.js` contains shared storage, task actions, rendering, and page-specific insights.
 
-⚠️ Incorrect naming or structure may lead to your submission being ignored.
+## Cleanup
 
----
-
-## 📝 What to Submit
-
-For each assignment:
-
-* Create a new folder: `Assignment_X`
-* Include all required files
-* Ensure your project:
-
-  * Runs without errors
-  * Is neatly organized
-  * Uses meaningful file names
-
-(Optional but recommended)
-
-* Add a `README.md` explaining:
-
-  * What you built
-  * How to run it
-
----
-
-## 🔀 Submission Workflow (Do This Every Time)
-
-### 1. Fork the Repository
-
-👉 https://github.com/varunaditya27/CC-Web-Dev-Bootcamp-Submissions
-Click **Fork**
-
----
-
-### 2. Clone Your Fork
-
-```
-git clone https://github.com/<your-username>/CC-Web-Dev-Bootcamp-Submissions.git
-cd CC-Web-Dev-Bootcamp-Submissions
-```
-
----
-
-### 3. (First Time Only) Create Your Folder
-
-```
-mkdir YourName_USN
-```
-
----
-
-### 4. Add Your Assignment
-
-```
-YourName_USN/Assignment_X/
-```
-
----
-
-### 5. Stage, Commit, Push
-
-```
-git add .
-git commit -m "Assignment_X - YourName"
-git push origin main
-```
-
----
-
-### 6. Create Pull Request (PR)
-
-* Go to your fork on GitHub
-* Click **Compare & Pull Request**
-* Submit the PR
-
----
-
-## 🔁 Updating Your Fork (IMPORTANT)
-
-Before every new assignment, sync your repo:
-
-```
-git remote add upstream https://github.com/varunaditya27/CC-Web-Dev-Bootcamp-Submissions.git
-git pull upstream main
-git push origin main
-```
-
----
-
-## ⚠️ Rules
-
-* ❌ Do NOT touch other students' folders
-* ❌ Do NOT rename/delete existing content
-* ❌ Do NOT push directly to main repo
-* ✅ Always submit via PR
-* ✅ Follow structure strictly
-
----
-
-## 💡 Tips
-
-* Start early — rushed work shows
-* If something breaks, debug it (that’s where real learning happens)
-* Don’t just copy — understand what you write
-
----
-
-<div align="center">
-
-## 🎯 Final Note
-
-Don’t treat this like a checklist.
-Treat it like your **first step into building real-world projects**.
-
-**Consistency > perfection. Keep showing up.**
-
----
-
-Happy coding 💻🔥
-
-</div>
+The empty `src` folders and local `.venv` / `node_modules` directories were removed because this project has no Python or Node dependency manifest and runs directly from static files.
